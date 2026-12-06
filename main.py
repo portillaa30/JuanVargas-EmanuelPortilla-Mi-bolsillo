@@ -56,11 +56,11 @@ def main():
         print("=====")
 
         if opcion == "1":
-            print(registrar_gasto(gastos))
+            registrar_gasto(gastos)
         elif opcion == "2":
-            print(listar_gastos(gastos))
+            listar_gastos(gastos)
         elif opcion == "3":
-            print("Función de ver total gastado en construcción.")
+            ver_total_gastado(gastos)
         elif opcion == "4":
             print("Saliendo de MiBolsillo. ¡Hasta pronto!")
             break
