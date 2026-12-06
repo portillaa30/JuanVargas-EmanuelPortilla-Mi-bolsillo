@@ -14,18 +14,26 @@ def registrar_gasto(gastos):
     categoria = input("Categoría: ").strip()
     valor_texto = input("Valor: ").strip()
 
+    if not descripcion or not categoria:
+        print("Error: la descripción y la categoría no pueden estar vacías.")
+        return
+
     try:
         valor = float(valor_texto)
     except ValueError:
         print("Error: el valor debe ser un número.")
         return
 
+    if valor <= 0:
+        print("Error: el valor debe ser mayor que cero")
+        return
+    
     gasto = {
         "descripcion": descripcion,
         "categoria": categoria,
         "valor": valor
     }
-    gastos.append(gastos)
+    gastos.append(gasto)
     print(f'Gasto "{descripcion}" registrado correctamente.')
 
 
