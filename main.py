@@ -36,7 +36,7 @@ def main():
         print("=====")
 
         if opcion == "1":
-            print("Función de registrar gasto en construcción.")
+            print(registrar_gasto(gastos))
         elif opcion == "2":
             print("Función de listar gastos en construcción.")
         elif opcion == "3":
