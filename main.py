@@ -9,6 +9,25 @@ def mostrar_menu():
     print("===")
 
 
+def registrar_gasto(gastos):
+    descripcion = input("Descripción: ").strip()
+    categoria = input("Categoría: ").strip()
+    valor_texto = input("Valor: ").strip()
+
+    try:
+        valor = float(valor_texto)
+    except ValueError:
+        print("Error: el valor debe ser un número.")
+        return
+
+    gasto = {
+        "descripcion": descripcion,
+        "categoria": categoria,
+        "valor": valor
+    }
+    gastos.append(gasto)
+    print(f'Gasto "{descripcion}" registrado correctamente.')
+
 def main():
     gastos = []
     while True:
