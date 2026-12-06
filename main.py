@@ -34,8 +34,20 @@ def listar_gastos(gastos):
     if not gastos:
         print("No hay gastos registrados.")
         return
-
     
+    print("\n--- GASTOS REGISTRADOS ---")
+    for i, gasto in enumerate(gastos, start=1):
+        print(f"{i}. {gasto['descripcion']} | {gasto['categoria']} | ${gasto['valor']:.0f}")
+
+def ver_total_gastado(gastos):
+    total = 0
+    for gasto in gastos:
+        total += gasto["valor"]
+
+    print(f"Gastos registrados: {len(gastos)}")
+    print(f"Total gastado: ${total:,.0f}".replace(",", "."))
+
+
 def main():
     gastos = []
     while True:
