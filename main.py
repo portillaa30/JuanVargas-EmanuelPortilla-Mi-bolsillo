@@ -1,0 +1,33 @@
+def mostrar_menu():
+    print("\nMIBOLSILLO")
+    print("===")
+    print("FONDO DE EMPLEADOS UNIDOS")
+    print("1. Registrar gasto")
+    print("2. Listar gastos")
+    print("3. Ver total gastado")
+    print("4. Salir")
+    print("===")
+
+
+def main():
+    gastos = []
+    while True:
+        mostrar_menu()
+        opcion = input("Seleccione una opción: ").strip()
+        print("=====")
+
+        if opcion == "1":
+            print("Función de registrar gasto en construcción.")
+        elif opcion == "2":
+            print("Función de listar gastos en construcción.")
+        elif opcion == "3":
+            print("Función de ver total gastado en construcción.")
+        elif opcion == "4":
+            print("Saliendo de MiBolsillo. ¡Hasta pronto!")
+            break
+        else:
+            print("Opción no válida. Intente nuevamente.")
+
+
+if __name__ == "__main__":
+    main()
