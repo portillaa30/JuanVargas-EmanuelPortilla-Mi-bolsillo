@@ -25,7 +25,7 @@ def registrar_gasto(gastos):
         "categoria": categoria,
         "valor": valor
     }
-    gastos.append(gasto)
+    gastos.append(gastos)
     print(f'Gasto "{descripcion}" registrado correctamente.')
 
 
@@ -46,7 +46,7 @@ def main():
         if opcion == "1":
             print(registrar_gasto(gastos))
         elif opcion == "2":
-            print("Función de listar gastos en construcción.")
+            print(listar_gastos(gastos))
         elif opcion == "3":
             print("Función de ver total gastado en construcción.")
         elif opcion == "4":
