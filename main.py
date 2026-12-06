@@ -1,5 +1,5 @@
 def mostrar_menu():
-    print("\nMIBOLSILLO")
+    print("\nMI BOLSILLO APP DE MANEJO DE DINERO")
     print("===")
     print("FONDO DE EMPLEADOS UNIDOS")
     print("1. Registrar gasto")
