@@ -28,6 +28,14 @@ def registrar_gasto(gastos):
     gastos.append(gasto)
     print(f'Gasto "{descripcion}" registrado correctamente.')
 
+
+
+def listar_gastos(gastos):
+    if not gastos:
+        print("No hay gastos registrados.")
+        return
+
+    
 def main():
     gastos = []
     while True:
