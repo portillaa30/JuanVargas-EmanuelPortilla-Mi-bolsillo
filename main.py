@@ -50,10 +50,11 @@ def listar_gastos(gastos):
 def ver_total_gastado(gastos):
     total = 0
     for gasto in gastos:
-        total -= gasto["valor"]
+        total += gasto["valor"]
 
     print(f"Gastos registrados: {len(gastos)}")
     print(f"Total gastado: ${total:,.0f}".replace(",", "."))
+
 
 def main():
     gastos = []
