@@ -6,4 +6,3 @@ venv/
 *.log
 .env
 gastos.txt
-evidencias
